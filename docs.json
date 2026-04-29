@@ -83,6 +83,12 @@
       }
     ]
   },
+  "openapi": "https://deckr-backend-577483911306.us-central1.run.app/openapi.json",
+  "api": {
+    "playground": {
+      "mode": "hide"
+    }
+  },
   "analytics": {
     "ga4": {
       "measurementId": "G-XXXXXXXXXX"

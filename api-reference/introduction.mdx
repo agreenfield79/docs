@@ -1,9 +1,9 @@
 ---
 title: "API Reference"
-description: "Deckr backend API — powered by FastAPI."
+description: "Deckr backend API — 45 endpoints auto-generated from the FastAPI OpenAPI spec."
 ---
 
-The Deckr backend exposes a REST API built with FastAPI. The full interactive API reference is auto-generated from the OpenAPI specification.
+The API Reference is auto-generated from the Deckr backend's OpenAPI specification and stays in sync with the codebase on every deployment.
 
 ## Base URL
 
@@ -11,20 +11,29 @@ The Deckr backend exposes a REST API built with FastAPI. The full interactive AP
 https://deckr-backend-577483911306.us-central1.run.app
 ```
 
-## Authentication
+## Endpoint groups
 
-API endpoints used by the frontend are served from the same origin. Direct API access for integrations requires an API key — contact the Deckr team for access.
+| Group | Description |
+|---|---|
+| **Agents** | Run agents, trigger the pipeline, stream events |
+| **Upload** | List uploaded documents |
+| **Forms** | Read and write borrower profile and loan request |
+| **Financials** | Chart data, ratios, covenants, forecast, summary |
+| **Graph** | Neo4j deal graph, guarantors, industry, external network |
+| **Workspace** | File tree, read/write/delete files, folder management |
+| **Mongo** | Word cloud, document coverage, pipeline timeline |
+| **SLACR** | Risk components, SHAP/LIME explainability |
+| **Risk** | Risk score read/write |
+| **Deck / Deckr** | Generate and save credit memo and deal sheet |
+| **Admin** | Reset pipeline data |
+| **Status** | Pipeline run history |
+| **Interpret** | Neural SLACR run and output |
+| **Projections** | Financial projection run and output |
 
-## Interactive docs
+## Interactive playground
 
-The full Swagger UI is available at:
+The live request playground is disabled on this docs site. To interact with the API directly, use the Swagger UI:
 
 ```
 https://deckr-backend-577483911306.us-central1.run.app/docs
-```
-
-The OpenAPI JSON spec is available at:
-
-```
-https://deckr-backend-577483911306.us-central1.run.app/openapi.json
 ```
