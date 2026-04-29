@@ -1,0 +1,76 @@
+{
+  "projectType": "saas",
+  "projectName": "True People Search",
+  "projectDescription": "A people search service that helps users find contact information, background details, and public records for individuals across the United States.",
+  "theme": "almond",
+  "primaryColor": "#44647c",
+  "lightColor": "#9cb4bc",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "how-it-works",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Searching",
+            "pages": [
+              "searching/people-search",
+              "searching/phone-lookup",
+              "searching/address-lookup",
+              "searching/reading-results"
+            ]
+          },
+          {
+            "group": "Account",
+            "pages": [
+              "account/signup",
+              "account/subscription",
+              "account/privacy-settings"
+            ]
+          },
+          {
+            "group": "Legal & Privacy",
+            "pages": [
+              "legal/opt-out",
+              "legal/data-sources",
+              "legal/permissible-use"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting",
+              "help/contact-support"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "People search by name, phone, or address",
+    "Comprehensive public records lookup",
+    "Background information and contact details",
+    "Reverse phone number lookup",
+    "Address history and neighbor search",
+    "Opt-out and privacy controls",
+    "Subscription-based access with unlimited searches"
+  ],
+  "publicApiSurface": [
+    "Search by name (first, last, city, state)",
+    "Reverse phone lookup",
+    "Address/property lookup",
+    "View full report (contact info, relatives, address history)",
+    "Account management (subscription, billing)",
+    "Opt-out request submission"
+  ]
+}

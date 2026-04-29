@@ -1,0 +1,66 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "almond",
+  "name": "True People Search",
+  "favicon": "https://media.brand.dev/4468be80-e0db-4c4f-9209-19fea3ee64dd.jpg",
+  "colors": {
+    "primary": "#44647c",
+    "light": "#9cb4bc"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/agreenfield79/deckr-docs"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "how-it-works",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Searching",
+            "pages": [
+              "searching/people-search",
+              "searching/phone-lookup",
+              "searching/address-lookup",
+              "searching/reading-results"
+            ]
+          },
+          {
+            "group": "Account",
+            "pages": [
+              "account/signup",
+              "account/subscription",
+              "account/privacy-settings"
+            ]
+          },
+          {
+            "group": "Legal & Privacy",
+            "pages": [
+              "legal/opt-out",
+              "legal/data-sources",
+              "legal/permissible-use"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting",
+              "help/contact-support"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
