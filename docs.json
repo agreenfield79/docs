@@ -2,7 +2,11 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Deckr",
-  "favicon": "/images/favicon.png",
+  "logo": {
+    "light": "/images/logo-light.svg",
+    "dark": "/images/logo.svg"
+  },
+  "favicon": "/images/logo.svg",
   "colors": {
     "primary": "#0F2D5B",
     "light": "#1A4A8A",
