@@ -1,16 +1,21 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "almond",
-  "name": "True People Search",
-  "favicon": "https://media.brand.dev/4468be80-e0db-4c4f-9209-19fea3ee64dd.jpg",
+  "theme": "mint",
+  "name": "Deckr",
+  "favicon": "/images/favicon.png",
   "colors": {
-    "primary": "#44647c",
-    "light": "#9cb4bc"
+    "primary": "#0F2D5B",
+    "light": "#1A4A8A",
+    "dark": "#0F2D5B"
+  },
+  "font": {
+    "family": "Inter"
   },
   "navbar": {
     "primary": {
-      "type": "github",
-      "href": "https://github.com/agreenfield79/deckr-docs"
+      "type": "button",
+      "label": "Launch App",
+      "href": "https://deckr-ai.com"
     }
   },
   "navigation": {
@@ -22,45 +27,71 @@
             "group": "Get Started",
             "pages": [
               "introduction",
-              "how-it-works",
               "quickstart"
             ]
           },
           {
-            "group": "Searching",
+            "group": "Using Deckr",
             "pages": [
-              "searching/people-search",
-              "searching/phone-lookup",
-              "searching/address-lookup",
-              "searching/reading-results"
+              "building-your-package",
+              "the-agent-pipeline",
+              "output-documents"
             ]
           },
           {
-            "group": "Account",
+            "group": "Analysis & Governance",
             "pages": [
-              "account/signup",
-              "account/subscription",
-              "account/privacy-settings"
+              "analysis-insights",
+              "governance-compliance"
             ]
           },
           {
-            "group": "Legal & Privacy",
+            "group": "Data & Integrations",
             "pages": [
-              "legal/opt-out",
-              "legal/data-sources",
-              "legal/permissible-use"
+              "data-integrations"
             ]
           },
           {
-            "group": "Help",
+            "group": "Reference",
             "pages": [
-              "help/faq",
-              "help/troubleshooting",
-              "help/contact-support"
+              "reference/changelog",
+              "reference/faq"
+            ]
+          },
+          {
+            "group": "About",
+            "pages": [
+              "about"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "API Reference",
+            "pages": [
+              "api-reference/introduction"
             ]
           }
         ]
       }
     ]
+  },
+  "analytics": {
+    "ga4": {
+      "measurementId": "G-XXXXXXXXXX"
+    }
+  },
+  "seo": {
+    "metatags": {
+      "canonical": "https://docs.deckr-ai.com"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/agreenfield79"
+    }
   }
 }
